@@ -33,6 +33,11 @@ NoMachine 旧版本的归档索引。本仓库仅用于版本记录与技术研�
 2. 如需安装或用于生产环境，建议优先从 NoMachine 官方渠道获取最新版本。
 3. 下载、安装及使用相关软件时，请遵守原软件许可协议和适用法律。
 
+###中文界面汉化（第三方工具）
+
+如需将 NoMachine Desktop Client 界面改为简体中文，可参考第三方项目 [tea4go/nomachine_zh_CN](https://github.com/tea4go/nomachine_zh_CN)。
+> **兼容性提示：**该工具仅声明适配 NoMachine Desktop Client **v9.5.7**，不保证兼容本仓库 Releases 中的 `9.8.2`、`9.7.3` 或 `9.1.24_6`。请勿在未确认兼容性的版本上直接使用。
+
 ## 支持的平台
 
 ```text
