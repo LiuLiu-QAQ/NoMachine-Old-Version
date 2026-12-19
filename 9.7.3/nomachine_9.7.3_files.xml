@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="nomachine_9.7.3_1_x86_64.rpm" source="original">
+    <mtime>1789512064</mtime>
+    <size>82059518</size>
+    <md5>d3b3605b65d8931a200ffce520fd7789</md5>
+    <crc32>9fbf4b3a</crc32>
+    <sha1>c007b78837728bc0ec77d667f3d858129285b7ec</sha1>
+    <format>Unknown</format>
+  </file>
+  <file name="nomachine_9.7.3_1_x86_64_archive.torrent" source="metadata">
+    <btih>2dd27d1e36524bc33b7070c6224b8c96fd67b2c1</btih>
+    <mtime>1789520305</mtime>
+    <size>4892</size>
+    <md5>633333e92260b4ddad0e8ad412eeb15d</md5>
+    <crc32>8a2ea891</crc32>
+    <sha1>a61814280b96137a61731b92a9de80667c3a1a4c</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="nomachine_9.7.3_1_x86_64_files.xml" source="original">
+    <format>Metadata</format>
+    <md5>f8b32e5676357a2853c58d3cc46b601d</md5>
+    <summation>md5</summation>
+  </file>
+  <file name="nomachine_9.7.3_1_x86_64_meta.sqlite" source="original">
+    <mtime>1789512132</mtime>
+    <size>20480</size>
+    <md5>7a618743d5f177716b23c6167db6daa6</md5>
+    <crc32>d4376a9c</crc32>
+    <sha1>d32618f4197ea33dff74f9a63b39c518ee98e6a5</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="nomachine_9.7.3_1_x86_64_meta.xml" source="original">
+    <mtime>1789520304</mtime>
+    <size>731</size>
+    <md5>0307049605cb44ed1324a6f3675ca01a</md5>
+    <crc32>1bc55801</crc32>
+    <sha1>b06744bc70293d3c501f7820339ed5be038053c6</sha1>
+    <format>Metadata</format>
+  </file>
+</files>
