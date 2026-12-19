@@ -1,12 +1,31 @@
 # NoMachine Old Version
 
-NoMachine 旧版本的归档索引，当前包含 `9.7.3` 和 `9.8.2` 的版本元数据、种子文件及下载链接清单。本仓库仅用于版本记录与技术研究，不托管安装包。
+NoMachine 旧版本的归档索引。本仓库仅用于版本记录与技术研究。
 
-## 仓库内容
+## 下载
 
-- `9.7.3/`：该版本的元数据、种子文件与文件清单。
-- `9.8.2/`：该版本的元数据、种子文件、文件清单及外部下载链接。
-- 外部下载链接可能失效；文件完整性和安全性请自行核验。
+请前往 [Releases](https://github.com/LiuLiu-QAQ/NoMachine-Old-Version/releases) 页面查看并下载对应版本的文件。
+
+### 9.8.2
+
+- Windows：`nomachine_9.8.2_x64.exe`、`nomachine_9.8.2_x86.exe`
+- macOS：`nomachine_9.8.2.dmg`
+- Linux DEB：`nomachine_9.8.2_amd64.deb`、`nomachine_9.8.2_i386.deb`、`nomachine_9.8.2_arm64.deb`、`nomachine_9.8.2_armhf.deb`
+- Linux RPM：`nomachine_9.8.2_x86_64.rpm`、`nomachine_9.8.2_i686.rpm`、`nomachine_9.8.2_aarch64.rpm`、`nomachine_9.8.2_armv7hl.rpm`
+- Linux TAR.GZ：`nomachine_9.8.2_i686.tar.gz`、`nomachine_9.8.2_aarch64.tar.gz`、`nomachine_9.8.2_armv7hl.tar.gz`
+
+### 9.7.3
+
+- Windows：`NoMachine_v9.7.3.exe`
+- Linux RPM：`nomachine_9.7.3_x86_64.rpm`
+
+### 9.1.24_6
+
+- Windows：`nomachine_9.1.24_6_x64.exe`、`nomachine_9.1.24_6_x86.exe`
+- macOS：`nomachine_9.1.24_6.dmg`
+- Linux DEB：`nomachine_9.1.24_6_amd64.deb`、`nomachine_9.1.24_6_i386.deb`
+- Linux RPM：`nomachine_9.1.24_6_x86_64.rpm`、`nomachine_9.1.24_6_i686.rpm`
+- Linux TAR.GZ：`nomachine_9.1.24_6_x86_64.tar.gz`、`nomachine_9.1.24_6_i686.tar.gz`
 
 ## 使用说明
 
