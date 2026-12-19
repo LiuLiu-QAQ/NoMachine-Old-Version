@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="nomachine_9.1.24_6.dmg" source="original">
+    <mtime>1788096143</mtime>
+    <size>107795075</size>
+    <md5>bb58dd04c93b386faa71c8bca3b585a3</md5>
+    <crc32>abe10057</crc32>
+    <sha1>df07cdf46f5f7c11e26afe2a0cfe547ec6548fc9</sha1>
+    <format>Mac OS X Disk Image</format>
+  </file>
+  <file name="nomachine_9.1.24_6_amd64.deb" source="original">
+    <mtime>1788096065</mtime>
+    <size>81229930</size>
+    <md5>0b4162766d6e12e80c7d53d361813e08</md5>
+    <crc32>f7f90f61</crc32>
+    <sha1>bfafef5cb97b8a5982ded2eebb6e965c7b54b1a1</sha1>
+    <format>Unknown</format>
+  </file>
+  <file name="nomachine_9.1.24_6_archive.torrent" source="metadata">
+    <btih>74fbea9b5e96c4eb3b8897e6d85e15a00041cc5a</btih>
+    <mtime>1788096251</mtime>
+    <size>31497</size>
+    <md5>1a6f295ce96a98b1fa20cfa4ff10eaa0</md5>
+    <crc32>d6794b3c</crc32>
+    <sha1>febba57dbf364f1cbdcd874cf4d61384874cb45e</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="nomachine_9.1.24_6_files.xml" source="original">
+    <format>Metadata</format>
+    <md5>8d5b36602f3fdf3f2c1e6843fecdc079</md5>
+    <summation>md5</summation>
+  </file>
+  <file name="nomachine_9.1.24_6_i386.deb" source="original">
+    <mtime>1788096129</mtime>
+    <size>79666372</size>
+    <md5>69b6226f926ac1a501ffac659e287bce</md5>
+    <crc32>c3ad8c8e</crc32>
+    <sha1>4f856999e10ee1dd212698576d629a183f1a906e</sha1>
+    <format>Unknown</format>
+  </file>
+  <file name="nomachine_9.1.24_6_i686.rpm" source="original">
+    <mtime>1788096135</mtime>
+    <size>80237998</size>
+    <md5>6e7ab084158500a6e914ed005fa98a20</md5>
+    <crc32>523575d3</crc32>
+    <sha1>80d004c79e4d5c687bbce54fed07664aea3afa6e</sha1>
+    <format>Unknown</format>
+  </file>
+  <file name="nomachine_9.1.24_6_i686.tar.gz" source="original">
+    <mtime>1788096122</mtime>
+    <size>79609716</size>
+    <md5>2ef30dba0a92ef227e9e9d25ed8e0759</md5>
+    <crc32>db309156</crc32>
+    <sha1>75b2d583a3ac29047ff007e1a3b9e3d69f711fc6</sha1>
+    <format>GZIP</format>
+  </file>
+  <file name="nomachine_9.1.24_6_meta.sqlite" source="original">
+    <mtime>1788096164</mtime>
+    <size>40960</size>
+    <md5>7b154d4adcd72c3885af18359f2383a4</md5>
+    <crc32>5748dd40</crc32>
+    <sha1>4f23b05641327523ae72a785a431f460902f716b</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="nomachine_9.1.24_6_meta.xml" source="original">
+    <mtime>1788096247</mtime>
+    <size>660</size>
+    <md5>5ac9a8e4e4747886d304a20fb2dea0a0</md5>
+    <crc32>6cb913eb</crc32>
+    <sha1>8b729c2069139769bfdb41cc2463e000559d6ee5</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="nomachine_9.1.24_6_x64.exe" source="original">
+    <mtime>1788096159</mtime>
+    <size>81113688</size>
+    <md5>729fe6e2d690eb020cd9210d232dd713</md5>
+    <crc32>816c142f</crc32>
+    <sha1>69be94455b1104a34b4428e45e8e4837ae307846</sha1>
+    <format>Windows Executable</format>
+  </file>
+  <file name="nomachine_9.1.24_6_x86.exe" source="original">
+    <mtime>1788096147</mtime>
+    <size>69696544</size>
+    <md5>6b7c3ba41f488b73c9b9ef33aaf05381</md5>
+    <crc32>979404ed</crc32>
+    <sha1>c09f513189fc94df29054df59de7dcf973c1f5a3</sha1>
+    <format>Windows Executable</format>
+  </file>
+  <file name="nomachine_9.1.24_6_x86_64.rpm" source="original">
+    <mtime>1788096113</mtime>
+    <size>81800498</size>
+    <md5>8a07f69ab7dfaa39fd8de7785c2433c5</md5>
+    <crc32>f0fe0eb2</crc32>
+    <sha1>f6e10f59a5920c4905cd35d465ffdf05f13c5cca</sha1>
+    <format>Unknown</format>
+  </file>
+  <file name="nomachine_9.1.24_6_x86_64.tar.gz" source="original">
+    <mtime>1788096094</mtime>
+    <size>81172086</size>
+    <md5>6faaca0080052cee53cc5f23f2e8f784</md5>
+    <crc32>2406c39f</crc32>
+    <sha1>4b5fe1248f9c89e82e98caa2d6d227f1bd0d80f1</sha1>
+    <format>GZIP</format>
+  </file>
+</files>
